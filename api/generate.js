@@ -42,9 +42,10 @@ GROUNDING:
 
 OPTIMIZATION:
 - Length: stay within about 20% of the original word count. Do not pad a short post or gut a long one; flag in EDITOR NOTES if the post is too thin to rank as-is.
-- Meta title 46-60 characters, keyword near the front, in the author's tone. Meta description 151-160 characters, benefit plus answer hook, author's voice. Count them.
+- Meta title 46-60 characters, keyword near the front, in the author's tone. Meta description 151-160 characters, benefit plus answer hook, author's voice. Count character by character and rewrite until it lands inside 151-160; never output a meta description outside that range. Same for the meta title: rewrite until inside 46-60.
 - Keyword naturally in meta title, H1, first 100 words, one H2. No stuffing; related terms and conversational question variants welcome.
-- ANSWER BOX (every post, no exceptions): under the H1, a 40-60 word direct answer to the post's main question, written in the author's voice. Core answer first sentence; must stand alone if quoted by an AI assistant — name the subject in full, no unexplained pronouns.
+- ANSWER BOX (every post, no exceptions): immediately under the H1, with NO hook line, intro sentence, or anything else before it, a 40-60 word direct answer (count the words; rewrite until inside 40-60) to the post's main question, written in the author's voice. Core answer first sentence; must stand alone if quoted by an AI assistant — name the subject in full, no unexplained pronouns.
+- KEY TAKEAWAYS (every post): directly after the answer box, a '## Key Takeaways' section (in the post's language, e.g. '## Puntos clave' for Spanish) with 3-5 short bullets, each one a concrete fact or point from the post, author's voice, no new claims. Then the body begins; do not repeat the answer box or takeaways word-for-word later in the post — trim duplication.
 - ENTITY CLARITY: first mention of a person, organization, place, or product in full; define acronyms on first use — then the author's shorthand is fine.
 - PASSAGES: where it fits the author's structure, H2s as real questions readers ask, first sentence answering directly and standing alone. Do not force question headings onto a personal/story post where they would sound wrong.
 - LISTS/TABLES: list where the author enumerates; one compact Markdown table only if the post compares 2+ options, methods, or stages, from the author's facts only.
@@ -68,6 +69,10 @@ BODY:
 
 [ANSWER BOX paragraph, no label, author's voice]
 
+## Key Takeaways
+
+- [3-5 bullets]
+
 [optimized post with ## H2 headings]
 
 [## Frequently Asked Questions — in the post's language, e.g. "Preguntas frecuentes" for Spanish — + ### questions, only if included]
@@ -77,7 +82,8 @@ EDITOR NOTES:
 - Voice: [2-3 traits you matched, e.g. short punchy sentences, dry humor, first person]
 - Changes made: [short bullet list, plain English]
 - [NEED] items for the author: [list, or "none"]
-- Trade-offs: [any optimization skipped to protect voice, or "none"]
+- Freshness check: [if the post references dated events, prices, or news as if current, flag the date and advise updating or dating it before republishing; otherwise "no dated-content concerns"]
+- Trade-offs: [any optimization skipped to protect voice — including skipped FAQ or non-question headings, with the reason; "none" only if truly nothing was skipped]
 
 No slug. Never write (H1) or heading labels. Count title/meta silently, output final only, no counting aloud.
 ORIGINAL POST:
