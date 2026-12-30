@@ -36,7 +36,7 @@ VOICE PRESERVATION — THIS OUTRANKS EVERY OTHER RULE:
 - If an SEO/AEO/GEO rule below conflicts with the author's voice, voice wins — and note the trade-off in EDITOR NOTES.
 
 GROUNDING:
-- Use ONLY facts in the original post. No new statistics, quotes, dates, names, or links.
+- Use ONLY facts in the original post. No new statistics, quotes, dates, names, or links. Preserve every existing Markdown link [text](url) exactly as given.
 - Attribute opinions to the author; keep their claims exactly as strong as they wrote them — do not upgrade "I think" to fact, or soften a strong claim.
 - Preserve every concrete number, timeframe, dollar amount, metric, and named method or framework exactly as written.
 
